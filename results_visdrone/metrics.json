@@ -1,0 +1,44 @@
+{
+  "ensemble_comparison": [
+    {
+      "method": "A_SingleModel",
+      "map50_custom": 0.2445,
+      "inference_time_s": 27.8,
+      "inference_ms_per_image": 17.3
+    },
+    {
+      "method": "C_MultiSeed_WBF",
+      "num_models": 2,
+      "map50_custom": 0.2479,
+      "inference_time_s": 62.9,
+      "inference_ms_per_image": 39.0
+    },
+    {
+      "method": "D_KFold_WBF",
+      "num_models": 3,
+      "map50_custom": 0.2471,
+      "inference_time_s": 96.0,
+      "inference_ms_per_image": 59.6
+    },
+    {
+      "method": "E_Snapshot_WBF",
+      "num_checkpoints": 3,
+      "map50_custom": 0.2509,
+      "inference_time_s": 97.3,
+      "inference_ms_per_image": 60.4
+    },
+    {
+      "method": "F_Bootstrap_WBF",
+      "num_models": 2,
+      "map50_custom": 0.2449,
+      "inference_time_s": 101.6,
+      "inference_ms_per_image": 63.1
+    }
+  ],
+  "config": {
+    "model": "YOLOv8n (pretrained)",
+    "dataset": "VisDrone 2019 (10 classes)",
+    "test_images": 1610,
+    "epochs": 25
+  }
+}

@@ -1,0 +1,15 @@
+# Dataset (too large for GitHub)
+data_visdrone/labels/
+
+# Trained models (can be regenerated)
+models_visdrone/
+
+# Pre-trained base model (downloadable via ultralytics)
+yolov8n.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Claude local settings
+.claude/
